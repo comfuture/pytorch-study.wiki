@@ -1,1 +1,1 @@
-Welcome to the pytorch-stydy wiki!
+- [레퍼런스](references)
