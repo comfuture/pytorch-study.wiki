@@ -3,6 +3,7 @@
 - http://www.yes24.com/Product/Goods/95343845 :star:, 1,3권
 - https://probml.github.io/pml-book/book1.html
 - https://pytorch.org/assets/deep-learning/Deep-Learning-with-PyTorch.pdf PyTorch 에서 배포, 영어
+- [처음 배우는 딥러닝](/files/deeplearning.zip) :package:
 
 ## Lectures
 - [cs231n](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture4.pdf)
