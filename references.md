@@ -6,6 +6,7 @@
 - [처음 배우는 딥러닝](files/deeplearning.zip) :package:
 
 ## Lectures
+- [파이토치 한국 사용자 모임](https://pytorch.kr/)
 - [cs231n](http://cs231n.stanford.edu/slides/2017/cs231n_2017_lecture4.pdf)
 - [Optimizer 종류 및 정리](https://ganghee-lee.tistory.com/24)
 - https://en.wikipedia.org/wiki/Conjugate_gradient_method 경사하강
